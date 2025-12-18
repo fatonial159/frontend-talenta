@@ -1,0 +1,69 @@
+aplikasi-talenta-mahasiswa-ums-rest-in-peace
+├── README.md
+├── README_EN.md
+├── frontend
+│   ├── README.md
+│   ├── app
+│   │   ├── (dashboard)
+│   │   │   ├── layout.tsx
+│   │   │   └── user
+│   │   │       ├── biodata
+│   │   │       │   └── page.tsx
+│   │   │       └── page.tsx
+│   │   ├── (public)
+│   │   │   ├── layout.tsx
+│   │   │   ├── not-found.tsx
+│   │   │   ├── page.tsx
+│   │   │   ├── search
+│   │   │   │   └── page.tsx
+│   │   │   └── talent
+│   │   │       └── [nim]
+│   │   │           └── page.tsx
+│   │   ├── favicon.ico
+│   │   ├── globals.css
+│   │   ├── layout.tsx
+│   │   ├── login
+│   │   │   └── page.tsx
+│   │   └── register
+│   │       └── register.tsx
+│   ├── components
+│   │   ├── talent
+│   │   │   ├── CVSection.tsx
+│   │   │   └── TalentCard.tsx
+│   │   └── ui
+│   │       └── Button.tsx
+│   ├── eslint.config.mjs
+│   ├── lib
+│   │   ├── api.ts
+│   │   └── dumyData.ts
+│   ├── next-env.d.ts
+│   ├── next.config.ts
+│   ├── node_modules
+│   │   ├── @tailwindcss
+│   │   │   └── postcss
+│   │   ├── @types
+│   │   │   ├── node
+│   │   │   ├── react
+│   │   │   └── react-dom
+│   │   ├── axios
+│   │   ├── eslint
+│   │   ├── eslint-config-next
+│   │   ├── next
+│   │   ├── react
+│   │   ├── react-dom
+│   │   ├── tailwindcss
+│   │   └── typescript
+│   ├── package.json
+│   ├── pnpm-lock.yaml
+│   ├── postcss.config.mjs
+│   ├── public
+│   │   ├── file.svg
+│   │   ├── files
+│   │   │   └── cv-fatonial159.pdf
+│   │   ├── globe.svg
+│   │   ├── next.svg
+│   │   ├── vercel.svg
+│   │   └── window.svg
+│   ├── tsconfig.json
+│   └── types
+└── struktur-proyek.txt

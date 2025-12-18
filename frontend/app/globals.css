@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Settingan tema custom bisa langsung disini (Fitur baru v4) */
+@theme {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* Custom CSS biasa */
+body {
+  background-color: white;
+  color: #1a202c; /* gray-900 */
+}
